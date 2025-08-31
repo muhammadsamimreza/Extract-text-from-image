@@ -7,19 +7,19 @@
     <!-- Tailwind Css CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
-    <!-- Tesseract CDN -->
+    <!-- Tesseract CDN (V-5) -->
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
   </head>
   <body>
     <div
-      class="w-[90%] mx-auto flex justify-center items-center border-1 border-red-400 h-screen"
+      class="w-[90%] mx-auto flex justify-center items-center border-1 border-red-400 min-h-screen"
     >
       <div>
         <input
           type="file"
-          name=""
-          id="imageInput"
-          class="outline-2 outline-yellow-400 rounded-md p-1"
+          class="file:border file:border-gray-400 file:bg-gray-100 file:px-3 file:py-1 file:text-black file:text-sm file:rounded-sm"
         />
+
         <button
           type="button"
           id="extractBtn"
@@ -27,7 +27,10 @@
         >
           Extract Text
         </button>
-        <div id="extractBox"></div>
+        <div
+          id="extractBox"
+          class="mt-10 border-1 border-green-500 w-[100%] h-[300px] overflow-scroll"
+        ></div>
       </div>
     </div>
 
